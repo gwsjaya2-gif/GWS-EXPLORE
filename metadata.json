@@ -1,0 +1,6 @@
+{
+  "name": "Explore GWS",
+  "description": "Platform digital edukasi botani dan ekowisata Glintung Water Street (GWS), Malang. Memadukan pemetaan interaktif, emulator QR Code terapan lapang, dan analisis berbasis sistem pakar kecerdasan buatan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
